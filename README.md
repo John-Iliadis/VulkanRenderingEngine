@@ -1,4 +1,4 @@
-# Ypsilantis Rendering Engine
+# Vulkan Rendering Engine
 
 A physically based forward+ rendering engine made with C++ using the Vulkan API.
 
