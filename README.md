@@ -105,3 +105,7 @@ Use the following options to manipulate the node hierarchy of the scene graph:
 ### Shadow Mapping
 
 ![](img/shadow_mapping.png)
+
+### Wireframe Rendering
+
+![](img/wireframe.png)
