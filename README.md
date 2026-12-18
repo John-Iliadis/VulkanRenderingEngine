@@ -62,7 +62,6 @@ Scene editor:
   - Import file dialogs
   - Node copy-pasting, duplicating, renaming, deleting
   - Asset inspection and customization
-- Hierarchical scene graph that contains node creation, drag and drop, copy-pasting, renaming, and deleting
 - Infinite grid
 - Transform gizmos
 - Coordinate system gizmo
