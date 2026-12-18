@@ -1,30 +1,68 @@
 # Vulkan Rendering Engine
 
-A physically based forward+ rendering engine made with C++ using the Vulkan API.
+A 3D graphics rendering engine made with C++ 20 using the Vulkan API. It implements numerous advanced rendering
+techniques, optimization techniques, and a GUI scene editor. For a further description of features, look below.
+
+
+## Preview
+
+### PBR + Image Based Lighting
+
+![](img/IBL2_gizmo_bloom.png)
+
+
+### Bloom Effect
+
+![](img/bloom1.png)
+
+![](img/bloom2.png)
+
+
+### Screen Space Ambient Occlusion (SSAO)
+
+![](img/ssao.png)
+
+### Shadow Mapping
+
+![](img/shadow_mapping.png)
+
+### Wireframe Rendering
+
+![](img/wireframe.png)
 
 
 ## Features
 
 Implementation of a variety of rendering techniques:
 - Physically based rendering using the metallic workflow
-- Image based lighting
+- Image based lighting 
 - Bloom
 - Screen space ambient occlusion (SSAO)
 - Cascaded shadow mapping
 - Omnidirectional shadow mapping
+- Spot shadow mapping
+- Wireframe rendering
 - Skybox
 - MSAA
 - HDR
 
 Optimizations techniques:
-- Instanced rendering
 - Compute based light culling
-- Asynchronous GLTF model loading
+- Instanced rendering
+- Asynchronous asset loading
 - Face culling
 - Depth prepass + early depth test
+- Precompiled headers
 
-Implementation of an editor:
-- Functional scene graph that contains node creation, drag and drop, copy-pasting, renaming, and deleting
+Scene editor:
+- Functionality:
+  - Hierarchical node graph
+  - Window docking
+  - Drag & drop
+  - Import file dialogs
+  - Node copy-pasting, duplicating, renaming, deleting
+  - Asset inspection and customization
+- Hierarchical scene graph that contains node creation, drag and drop, copy-pasting, renaming, and deleting
 - Infinite grid
 - Transform gizmos
 - Coordinate system gizmo
@@ -32,23 +70,7 @@ Implementation of an editor:
 - Camera with view and first person modes
 
 
-## Download
-
-The built project binaries can be found in the Releases section. Download the zip and run the executable.
-
-
-## Build
-
-- To build the project from scratch, use Clion and mingw. The project has not been configured for Visual Studio and MSVC.
-- The Vulkan SDK needs to be installed. All other dependencies are included in the project.
-- Set the target to "All targets" and build.
-
-
 ## How to Use
-
-- The built binaries includes some sample models. To render a model, drag and drop it into the "Scene" panel. 
-- The build binaries also include a loaded environment map for image based lighting. For that, click "Render Skybox" and
-  "Enable IBL Lighting" in the "Renderer" panel. 
 
 
 ### Model Loading
@@ -84,28 +106,12 @@ Use the following options to manipulate the node hierarchy of the scene graph:
   - Nodes generated from a loaded model
 
 
-## Preview Photos
+## Dependencies
 
-### PBR + Image Based Lighting
-
-![](img/IBL2_gizmo_bloom.png)
-
-
-### Bloom Effect
-
-![](img/bloom1.png)
-
-![](img/bloom2.png)
-
-
-### Screen Space Ambient Occlusion (SSAO)
-
-![](img/ssao.png)
-
-### Shadow Mapping
-
-![](img/shadow_mapping.png)
-
-### Wireframe Rendering
-
-![](img/wireframe.png)
+- GLFW
+- GLM
+- GLSLC
+- Assimp
+- ImGUI
+- STB
+- nlohman::json
